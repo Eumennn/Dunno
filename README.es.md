@@ -12,11 +12,7 @@ sitio: [eumennn.github.io/Dunno](https://eumennn.github.io/Dunno/)
 
 ## descargar
 
-- **windows 10 / 11 (64-bit):** [Dunno-setup.exe](https://github.com/Eumennn/Dunno/releases/download/v0.2.35/Dunno-setup.exe)  
-  no pide permisos de administrador, se instala en tu carpeta de usuario y ya.
-- **macOS (apple silicon & intel, macOS 11+):** [Dunno.dmg](https://github.com/Eumennn/Dunno/releases/download/v0.2.35/Dunno.dmg)
-  abres el dmg, lo arrastras a aplicaciones y listo.
-- **todas las versiones:** [GitHub Releases](https://github.com/eumennn/dunno/releases)
+**Próximamente. Las descargas están en pausa.**
 
 ---
 
